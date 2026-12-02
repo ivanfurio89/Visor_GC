@@ -1,16 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:28:28.101Z",
+  "generatedAt": "2026-12-02T17:47:34.878Z",
   "diasVentana": 2,
-  "focos": [
-    {
-      "lat": 27.75533,
-      "lon": -15.56955,
-      "confianza": "n",
-      "frp": 1.35,
-      "fecha": "2026-11-30",
-      "hora": "300",
-      "satelite": "N21",
-      "diaNoche": "N"
-    }
-  ]
+  "focos": []
 }
