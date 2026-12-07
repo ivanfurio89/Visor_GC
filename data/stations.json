@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:40:11.800Z",
+  "generatedAt": "2026-12-07T16:23:03.257Z",
   "sources": {
     "aemet": {
       "ok": false,
@@ -10,16 +10,30 @@
       "count": 12
     },
     "radar": {
-      "ok": true,
-      "bytes": 6271,
-      "path": "red/radar/regional/ca",
-      "intentos": []
+      "ok": false,
+      "intentos": [
+        {
+          "path": "red/radar/regional/ca",
+          "error": "petición inicial falló (401)"
+        }
+      ]
     },
     "riesgo-incendios": {
-      "ok": true,
-      "bytes": 84603,
-      "path": "incendios/mapasriesgo/previsto/dia/1/area/c",
-      "intentos": []
+      "ok": false,
+      "intentos": [
+        {
+          "path": "incendios/mapasriesgo/previsto/dia/1/area/c",
+          "error": "petición inicial falló (401)"
+        },
+        {
+          "path": "incendios/mapasriesgo/previsto/dia/0/area/c",
+          "error": "petición inicial falló (401)"
+        },
+        {
+          "path": "incendios/mapasriesgo/estimado/area/c",
+          "error": "petición inicial falló (401)"
+        }
+      ]
     },
     "firms": {
       "ok": true,
@@ -33,12 +47,12 @@
       "lat": 28.046164785953497,
       "lon": -15.725632187575213,
       "source": "GRAFCAN",
-      "ta": 19.53,
-      "hr": 51.35,
-      "vv": 4.4,
-      "dv": 45.59,
+      "ta": 23.37,
+      "hr": 33.01,
+      "vv": 7.7,
+      "dv": 23.86,
       "prec": 0,
-      "fint": "2026-12-07T04:30:00"
+      "fint": "2026-12-07T16:10:00"
     },
     {
       "id": "grafcan-7",
@@ -46,12 +60,12 @@
       "lat": 28.14059497904326,
       "lon": -15.63233351579239,
       "source": "GRAFCAN",
-      "ta": 18.3,
-      "hr": 81.65,
-      "vv": 12.3,
-      "dv": 77.46,
+      "ta": 20.22,
+      "hr": 65.17,
+      "vv": 11.8,
+      "dv": 60.39,
       "prec": 0,
-      "fint": "2026-12-07T04:30:00"
+      "fint": "2026-12-07T16:10:00"
     },
     {
       "id": "grafcan-10",
@@ -59,12 +73,12 @@
       "lat": 28.107409919574643,
       "lon": -15.584156541632426,
       "source": "GRAFCAN",
-      "ta": 15.74,
+      "ta": 18.01,
       "hr": 0,
-      "vv": 8.6,
-      "dv": 151.89,
+      "vv": 9.1,
+      "dv": 113.75,
       "prec": 0,
-      "fint": "2026-12-07T04:30:00"
+      "fint": "2026-12-07T16:00:00"
     },
     {
       "id": "grafcan-14",
@@ -72,12 +86,12 @@
       "lat": 28.15071547311954,
       "lon": -15.42064990988915,
       "source": "GRAFCAN",
-      "ta": 20.75,
-      "hr": 77.2,
-      "vv": 5.4,
-      "dv": 80.03,
+      "ta": 22.26,
+      "hr": 70,
+      "vv": 5,
+      "dv": 48.11,
       "prec": 0,
-      "fint": "2026-12-07T04:30:00"
+      "fint": "2026-12-07T16:10:00"
     },
     {
       "id": "grafcan-15",
@@ -85,12 +99,12 @@
       "lat": 27.88679722612621,
       "lon": -15.563562172392002,
       "source": "GRAFCAN",
-      "ta": 15.84,
-      "hr": 67.21,
-      "vv": 15.8,
-      "dv": 355.25,
+      "ta": 18,
+      "hr": 51.95,
+      "vv": 13.4,
+      "dv": 286.48,
       "prec": 0,
-      "fint": "2026-12-07T04:30:00"
+      "fint": "2026-12-07T16:10:00"
     },
     {
       "id": "grafcan-19",
@@ -111,12 +125,12 @@
       "lat": 27.883128287956577,
       "lon": -15.72237060234272,
       "source": "GRAFCAN",
-      "ta": 16.25,
-      "hr": 66.98,
-      "vv": 5.3,
-      "dv": 86.77,
+      "ta": 20.53,
+      "hr": 62.52,
+      "vv": 7.1,
+      "dv": 229.67,
       "prec": 0,
-      "fint": "2026-12-07T04:20:00"
+      "fint": "2026-12-07T16:00:00"
     },
     {
       "id": "grafcan-25",
@@ -124,12 +138,12 @@
       "lat": 28.003039965805883,
       "lon": -15.540719012113314,
       "source": "GRAFCAN",
-      "ta": null,
-      "hr": null,
-      "vv": null,
-      "dv": null,
-      "prec": null,
-      "fint": "2026-12-06T23:50:00"
+      "ta": 14.07,
+      "hr": 49.86,
+      "vv": 3.3,
+      "dv": 354.55,
+      "prec": 0,
+      "fint": "2026-12-07T16:10:00"
     },
     {
       "id": "grafcan-27",
@@ -150,12 +164,12 @@
       "lat": 28.01030936270712,
       "lon": -15.68235121750555,
       "source": "GRAFCAN",
-      "ta": 12.1,
-      "hr": 71.39,
-      "vv": 2.9,
-      "dv": 234.8,
+      "ta": 15.26,
+      "hr": 50.8,
+      "vv": 8.3,
+      "dv": 145.99,
       "prec": 0,
-      "fint": "2026-12-07T04:20:00"
+      "fint": "2026-12-07T16:00:00"
     },
     {
       "id": "grafcan-42",
@@ -163,12 +177,12 @@
       "lat": 27.99939025248747,
       "lon": -15.414397120966504,
       "source": "GRAFCAN",
-      "ta": 18.62,
-      "hr": 76.98,
-      "vv": 3.3,
-      "dv": 191.91,
+      "ta": 20.85,
+      "hr": 62.35,
+      "vv": 6.4,
+      "dv": 205.39,
       "prec": 0,
-      "fint": "2026-12-07T04:30:00"
+      "fint": "2026-12-07T16:10:00"
     },
     {
       "id": "grafcan-43",
