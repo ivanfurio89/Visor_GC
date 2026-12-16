@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T16:15:02.069Z",
+  "generatedAt": "2026-12-16T23:07:50.761Z",
   "path": "incendios/mapasriesgo/previsto/dia/1/area/c",
   "file": "riesgo-incendios.png",
   "metadatos": {
-    "unidad_generadora": "Servicio de Aplicaciones Agrícolas e Hidrológicas",
-    "descripción": "Mapa de niveles de riesgo meteorológico de incedios forestales",
+    "unidad_generadora": "Servicio de Aplicaciones AgrÃ­colas e HidrolÃ³gicas",
+    "descripciÃ³n": "Mapa de niveles de riesgo meteorolÃ³gico de incedios forestales",
     "periodicidad": "diario",
     "formato": "image/png",
-    "copyright": "© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma.",
+    "copyright": "Â© AEMET. Autorizado el uso de la informaciÃ³n y su reproducciÃ³n citando a AEMET como autora de la misma.",
     "notaLegal": "https://www.aemet.es/es/nota_legal"
   }
 }
