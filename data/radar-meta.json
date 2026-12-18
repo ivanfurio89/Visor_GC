@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T21:00:14.964Z",
+  "generatedAt": "2026-12-18T00:26:24.620Z",
   "path": "red/radar/regional/ca",
-  "file": "radar.gif",
+  "file": "radar.png",
   "metadatos": {
     "unidad_generadora": "TeledetecciÃ³n Terrestre",
     "descripcion": "PPI (Z) de cada radar regional",
